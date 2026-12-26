@@ -1,38 +1,32 @@
-# 🖼️ Image Search Engine
+# Hemisphere Finder (React)
 
-A powerful and user-friendly **Image Search Engine** built using HTML, CSS, JavaScript, and Python. This project enables users to input a keyword or description and fetch relevant images in real-time using image recognition and web-scraping logic (or API-based fetching if integrated).
+> A small React app that shows whether you are in the northern or southern hemisphere.
 
-> 📍 GitHub Repository: [github.com/DURKESH-KUMAR/img-search-engine](https://github.com/DURKESH-KUMAR/img-search-engine)
+Despite the repository name, this is a location app and not an image search engine. It takes the visitor's latitude and shows a matching message and picture.
 
----
+## Files
 
-## 🚀 Features
+- `src/index.js` - app entry point
+- `src/LocationDisplay.js` - picks the text and image from the latitude
+- `src/LocationDisplay.css` - styles
+- `src/images/` - north and south pictures
+- `src/App.js` - unused Create React App template
+- `public/` - static files and hosting redirects
 
-- 🔍 Search for images using keywords
-- 🖼️ Display fetched images in a responsive gallery
-- 📥 Download or view full-resolution images
-- 🌐 Backend API (Python) to handle search and image retrieval
-- ⚡ Fast and intuitive interface
+## Getting started
 
----
-
-## 📂 Technologies Used
-
-### Frontend:
-- **HTML5**
-- **CSS3**
-- **JavaScript (Vanilla JS)**
-
-### Backend:
-- **Python**
-- **Flask** (for serving image search API)
-- **Requests / BeautifulSoup** *(if scraping is used)*
-
----
-
-## 🛠️ Setup Instructions
-
-### 1. Clone the repository
 ```bash
 git clone https://github.com/DURKESH-KUMAR/img-search-engine.git
+cd img-search-engine
+```
 
+You need Node.js.
+```bash
+npm install
+npm start
+```
+Open `http://localhost:3000` and allow location access when asked. Use `npm run build` for a production build.
+
+## Author
+
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
